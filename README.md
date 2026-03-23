@@ -1,43 +1,160 @@
-Price Scraper — Automated Product Price Collector
-Automatically collects product prices from websites and saves them to a formatted Excel spreadsheet.
-What it does
+# 🚀 Price Scraper — Automated Product Price Collector
 
-Visits product pages and extracts: name, price, availability and rating
-Saves everything to a clean, formatted Excel file with color coding
-Adds a summary section (average price, cheapest, most expensive)
-Runs automatically — just set the URLs and execute
+A powerful and lightweight Python tool that automatically collects product data from websites and exports it into a well-structured Excel spreadsheet.
 
-Technologies used
+---
 
-Python 3.10+
-requests — HTTP requests
-BeautifulSoup4 — HTML parsing
-openpyxl — Excel file generation
-lxml — HTML parser
+## 📌 Overview
 
-How to run
-1. Clone the repository
-bashgit clone https://github.com/your-username/price-scraper.git
+**Price Scraper** is designed for developers, analysts, and e-commerce professionals who want to monitor product prices efficiently.
+
+With minimal setup, you can track multiple product pages and generate organized reports in seconds.
+
+---
+
+## ⚙️ Features
+
+* 🔍 Scrapes product data from web pages:
+
+  * Product name
+  * Price
+  * Availability
+  * Rating
+
+* 📊 Generates a clean Excel report with:
+
+  * Styled formatting
+  * Color-coded data
+  * Automatic summaries
+
+* 📈 Built-in analytics:
+
+  * Average price
+  * Cheapest product
+  * Most expensive product
+
+* ⚡ Easy to use and fully customizable
+
+* 🕒 Ready for automation (cron jobs / task scheduler)
+
+---
+
+## 🛠️ Tech Stack
+
+* **Python 3.10+**
+* **requests** — HTTP requests
+* **BeautifulSoup4** — HTML parsing
+* **lxml** — Fast parser
+* **openpyxl** — Excel file creation
+
+---
+
+## 📦 Installation
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/your-username/price-scraper.git
 cd price-scraper
-2. Install dependencies
-bashpip install -r requirements.txt
-3. Add your product URLs
-Open scraper.py and edit the URLS_PARA_MONITORAR list:
-pythonURLS_PARA_MONITORAR = [
+```
+
+### 2. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+## ▶️ Usage
+
+### 1. Add product URLs
+
+Open `scraper.py` and update the list:
+
+```python
+URLS_TO_MONITOR = [
     "https://your-store.com/product-1",
     "https://your-store.com/product-2",
 ]
-4. Run
-bashpython scraper.py
-The file precos_produtos.xlsx will be generated in the same folder.
-Excel output
-ColumnDescriptionProductFull product namePricePrice in original currencyAvailabilityIn stock / Out of stockRatingStar rating (1–5)URLOriginal product pageDateDate and time of collection
-Use cases
+```
 
-Monitor competitor prices daily
-Track price changes over time
-Generate reports for purchasing decisions
-E-commerce price intelligence
+### 2. Run the script
 
-License
-MIT — free to use and modify.
+```bash
+python scraper.py
+```
+
+---
+
+## 📁 Output
+
+After execution, an Excel file will be generated:
+
+📄 **`product_prices.xlsx`**
+
+### Included columns:
+
+| Column       | Description                |
+| ------------ | -------------------------- |
+| Product      | Full product name          |
+| Price        | Price in original currency |
+| Availability | In stock / Out of stock    |
+| Rating       | Star rating (1–5)          |
+| URL          | Original product page      |
+| Date         | Collection timestamp       |
+
+---
+
+## 💡 Use Cases
+
+* 🛒 Competitor price monitoring
+* 📉 Price tracking over time
+* 📊 Business intelligence reports
+* 🧠 Data analysis for decision making
+
+---
+
+## 🔄 Automation (Optional)
+
+You can automate execution using:
+
+* **Windows Task Scheduler**
+* **Linux/macOS cron jobs**
+
+Example (cron):
+
+```bash
+0 9 * * * python /path/to/scraper.py
+```
+
+---
+
+## ⚠️ Disclaimer
+
+This tool is intended for educational and personal use.
+Make sure to respect each website’s **Terms of Service** and **robots.txt** policies before scraping.
+
+---
+
+## 👨‍💻 Author
+
+Developed by Felipe Gabriel
+
+---
+
+## ⭐ Contributing
+
+Contributions are welcome!
+
+1. Fork the project
+2. Create your feature branch
+3. Commit your changes
+4. Push to the branch
+5. Open a Pull Request
+
+---
+
+## 📄 License
+
+This project is licensed under the **MIT License**.
